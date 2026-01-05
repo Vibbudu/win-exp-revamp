@@ -69,5 +69,7 @@ mod tests {
         assert_eq!(natural_cmp("_a", "a"), Ordering::Less);
         assert_eq!(natural_cmp("1", "a"), Ordering::Less);
         assert_eq!(natural_cmp("img 9", "img 10"), Ordering::Less);
+        assert_eq!(natural_cmp("", "a"), Ordering::Less);
+        assert_eq!(natural_cmp("file002", "file2"), Ordering::Greater);
     }
 }
