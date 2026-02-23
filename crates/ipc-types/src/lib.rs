@@ -80,6 +80,13 @@ pub struct NamedPath {
     pub path: String,
 }
 
+impl Entry {
+    /// Returns true if the entry has the hidden attribute bit set.
+    pub fn is_hidden(&self) -> bool {
+        (self.attrs & ATTR_HIDDEN) != 0
+    }
+}
+
 #[derive(Clone, Debug, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct RecentItem {
