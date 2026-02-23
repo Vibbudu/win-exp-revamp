@@ -23,6 +23,7 @@ pub struct Entry {
     pub ext: String,
 }
 
+/// Win32 file attribute bitmasks mirrored from `FILE_ATTRIBUTE_*`.
 pub const ATTR_READONLY: u32 = 0x1;
 pub const ATTR_HIDDEN: u32 = 0x2;
 pub const ATTR_SYSTEM: u32 = 0x4;
