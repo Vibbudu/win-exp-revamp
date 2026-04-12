@@ -102,3 +102,16 @@ fn parse_size(s: &str) -> Option<u64> {
         s.parse::<u64>().ok()
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parse_size_units() {
+        assert_eq!(parse_size("512b"), Some(512));
+        assert_eq!(parse_size("2kb"), Some(2048));
+        assert_eq!(parse_size("1mb"), Some(1024 * 1024));
+        assert_eq!(parse_size("bad"), None);
+    }
+}
