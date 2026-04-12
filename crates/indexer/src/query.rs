@@ -88,6 +88,7 @@ impl QueryFilter {
     }
 }
 
+/// Parses human-readable byte size suffixes (b, kb, mb, gb) into raw bytes.
 fn parse_size(s: &str) -> Option<u64> {
     let s = s.trim().to_lowercase();
     if let Some(num) = s.strip_suffix("gb") {
@@ -102,6 +103,7 @@ fn parse_size(s: &str) -> Option<u64> {
         s.parse::<u64>().ok()
     }
 }
+
 
 #[cfg(test)]
 mod tests {
