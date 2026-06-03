@@ -85,6 +85,11 @@ impl Entry {
     pub fn is_hidden(&self) -> bool {
         (self.attrs & ATTR_HIDDEN) != 0
     }
+
+    /// Returns true if the entry has the system attribute bit set.
+    pub fn is_system(&self) -> bool {
+        (self.attrs & ATTR_SYSTEM) != 0
+    }
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
