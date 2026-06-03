@@ -35,3 +35,7 @@ Keep commit summaries short, human, and in lowercase.
 1. Fork the repo and create a branch from `main`.
 2. Ensure `cargo test --workspace` passes cleanly.
 3. Keep PRs focused on a single feature or bug fix.
+
+## Workspace Layout
+
+Core crates live under `crates/` and the Slint UI shell is in `app/`.
