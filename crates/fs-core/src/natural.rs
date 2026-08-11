@@ -47,6 +47,7 @@ pub fn natural_cmp(a: &str, b: &str) -> Ordering {
     }
 }
 
+/// Folds ASCII and Unicode characters to lowercase for case-insensitive sorting.
 #[inline]
 fn fold(c: char) -> char {
     if c.is_ascii() { c.to_ascii_lowercase() } else { c.to_lowercase().next().unwrap_or(c) }
