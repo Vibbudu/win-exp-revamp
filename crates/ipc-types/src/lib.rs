@@ -164,3 +164,15 @@ pub struct SystemInfo {
     pub user_name: String,
     pub home: String,
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn entry_attribute_helpers() {
+        let entry = Entry { attrs: ATTR_HIDDEN | ATTR_READONLY, ..Default::default() };
+        assert!(entry.is_hidden());
+        assert!(!entry.is_system());
+    }
+}
