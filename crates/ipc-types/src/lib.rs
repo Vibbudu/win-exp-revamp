@@ -90,6 +90,11 @@ impl Entry {
     pub fn is_system(&self) -> bool {
         (self.attrs & ATTR_SYSTEM) != 0
     }
+
+    /// Returns true if the entry has the read-only attribute bit set.
+    pub fn is_readonly(&self) -> bool {
+        (self.attrs & ATTR_READONLY) != 0
+    }
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
