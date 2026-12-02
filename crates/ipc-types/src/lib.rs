@@ -179,5 +179,6 @@ mod tests {
         let entry = Entry { attrs: ATTR_HIDDEN | ATTR_READONLY, ..Default::default() };
         assert!(entry.is_hidden());
         assert!(!entry.is_system());
+        assert!(entry.is_readonly());
     }
 }
