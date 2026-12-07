@@ -73,5 +73,6 @@ mod tests {
         assert_eq!(natural_cmp("", "a"), Ordering::Less);
         assert_eq!(natural_cmp("file002", "file2"), Ordering::Greater);
         assert_eq!(natural_cmp("v1.2.10", "v1.2.2"), Ordering::Greater);
+        assert_eq!(natural_cmp("007", "7"), Ordering::Greater);
     }
 }
