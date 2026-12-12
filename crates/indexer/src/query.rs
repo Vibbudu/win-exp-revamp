@@ -116,5 +116,6 @@ mod tests {
         assert_eq!(parse_size("1mb"), Some(1024 * 1024));
         assert_eq!(parse_size("bad"), None);
         assert_eq!(parse_size("  1024  "), Some(1024));
+        assert_eq!(parse_size("1gb"), Some(1024 * 1024 * 1024));
     }
 }
